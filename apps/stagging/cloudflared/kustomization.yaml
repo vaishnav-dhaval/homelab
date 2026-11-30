@@ -4,3 +4,4 @@ kind: Kustomization
 resources:
   - tunnel-token.enc.yaml
   - deployment.yaml
+  - namespace.yaml
